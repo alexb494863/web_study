@@ -1,21 +1,24 @@
 .footer {
-    width:auto;
-    height: 293;
-    margin: 20px 20px;
-    padding: 0px 100px;
-    display: grid;
-    grid-template-columns: 400px 100px auto 550px;
-    grid-auto-rows: repeat(3, auto);
-    gap: 16px;
-    grid-template-areas:
-        "nav-links . . subsctipion"
-        "copyright . . ."
-        "confidentiality cookies messenger-icons author-self-advertisement";
+    &__container {
+        height: 293;
+        max-width: 1334px;
+        margin: 50px auto;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 400px 100px auto 520px;
+        grid-auto-rows: repeat(3, auto);
+        gap: 16px;
+        grid-template-areas:
+            "nav-links . . subsctipion"
+            "copyright . . ."
+            "confidentiality cookies messenger-icons author-self-advertisement";
+    }
 
     &__text {
-       color: @black;
-       font-family: @font1;
+        color: @black;
+        font-family: @font1;
     }
+
 
     &__nav-link-container {
         text-align: left;
@@ -50,9 +53,9 @@
     }
 
     &__cookies {
-       text-align: center;
-       grid-area: cookies;
-       text-align: left;
+        text-align: center;
+        grid-area: cookies;
+        text-align: left;
     }
 
     &__messenger-icons-container {
