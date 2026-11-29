@@ -1,6 +1,112 @@
 .events {
     padding: 140px 0 150px;
+
     &__listing {
         margin-bottom: 100px;
+        width: 1400px;
+        box-sizing: border-box;
+        margin: 0 auto;
+        align-items: center;
     }
+
+    &__events-list {
+        display: flex;
+        width: 100%;
+        flex-direction: row;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    &__event-card {
+        margin: 12px;
+    }
+
+    &__prices-table {
+        width: 1334px;
+        margin: 0 auto;
+        display: grid;
+        align-items: center;
+    }
+
+    &__give_me_more {
+        margin-top: 100px;
+    }
+
+    &__additional-service {
+        margin-top: 100px;
+    }
+
+    &__arrow-icon {
+        rotate: 90deg;
+    }
+
+    &__offers {
+        margin-top: 50px;
+    }
+
+    &__features {
+        .container();
+
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 260px;
+    }
+
+    &__prices {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    &__contacts {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    &__advantages {
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    &__feature {
+        display: grid;
+        margin: 0;
+        grid-template-columns: auto;
+        grid-template-rows: 110px 80px 70px;
+        gap: 0;
+        align-items: center;
+        align-content: center;
+        justify-content: center;
+
+    }
+
+    &__feature-icon {
+        margin: 0 auto;
+        grid-column: 1;
+        grid-row: 1;
+        width: 110px;
+        height: 110px;
+        align-self: center;
+    }
+
+    &__feature-header {
+        grid-column: 1;
+        grid-row: 2;
+        font-family: @font1;
+        font-size: 20px;
+        line-height: 1.35;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    &__feature-text {
+        grid-column: 1;
+        grid-row: 3;
+        font-family: @font1;
+        font-size: 16px;
+        line-height: 1.35;
+        font-weight: 400;
+        text-align: center;
+    }
+
 }
