@@ -31,6 +31,10 @@
         width: 522px;
         height: 522px;
         margin: 0 45px;
+        overflow: hidden;
+        &:hover img {
+            transform: scale(1.2);
+        }
     }
 
     &__photo-left-block {
@@ -65,13 +69,12 @@
         }
     }
 
-
-
     &__main-photo {
         width: 100%;
         height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
     }
-
 
     &__reserve {
         margin-top: 30px;

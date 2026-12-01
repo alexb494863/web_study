@@ -19,8 +19,20 @@
         font-family: @font1;
     }
 
-
     &__nav-link-container {
+        margin: 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    &__nav-link-container img {
+        margin-right: 22px;
+    }
+
+    &__nav-link-wrapper {
+        margin: 0;
         text-align: left;
         grid-area: nav-links;
         display: flex;
@@ -29,7 +41,7 @@
 
     &__nav-link {
         text-decoration: none;
-        padding: 10px 28px;
+        padding: 10px 0;
         font-weight: 600;
         color: @black;
         &:hover {
