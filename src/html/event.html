@@ -1,84 +1,100 @@
 <!DOCTYPE html>
+
 <html lang="ru">
 
-@@include('blocks/head.html')
+    @@include('blocks/head.html')
 
-<body class="body">
+    <body class="body">
 
-    @@include('blocks/page-header.html')
+        @@include('blocks/page-header.html')
 
-    @@include('blocks/bread_crumbs.html', {"path": "Главная / Мероприятия / Вечер / The Best of Sade"})
+        @@include('blocks/bread_crumbs.html', {"path": "Главная / Мероприятия / Вечер / The Best of Sade"})
 
-    <main class="main">
+        <main class="main">
 
-        <article class="event">
+            <article class="event">
 
-            <div class="event__content content">
-                <h5>Программа мероприятия</h5>
+                <div class="event__main-title-block">
+                    <h1 class="event__main-title">
+                        Вечер | The Best of Sade
+                    </h1>
 
-                <ul>
-                    <li>20:15 — Приветствие гостей</li>
-                    <li>20:30 — Первая подача блюд | Салаты</li>
-                    <li>20:40 — Живой вокал | Композиции 1-3</li>
-                    <li>21:20 — Подача горячих блюд</li>
-                    <li>21:30 — Живой вокал | Композиции 4-7</li>
-                    <li>22:15 — Подача десерта</li>
-                    <li>22:30 — Живой вокал | Композиции 8-9 </li>
-                    <li>23:00 — Завершение вечера</li>
-                </ul>
 
-                <h5>Best of Sade</h5>
+                    <div class="event__main-photo-block">
+                        <div class="event__photo-left-block">
+                            <img class="event__photo-line" src="assets/images/left_line.png" />
+                            <p class="event__photo-text">
+                                <span class="event__photo-text--big">16/12/2026</span>
+                                <br>Кафе «Птичка»
+                            </p>
+                            <img class="event__photo-line" src="assets/images/left_line.png" />
+                        </div>
 
-                <p>
-                    Первый альбом-компиляция Sade, выпущенный в 1994 году. Он содержит 9 треков,
-                    включая самые популярные хиты группы, раритеты и их любимые треки.
-                </p>
+                        <div class="event__main-photo-wrapper">
+                            <img class="event__main-photo" src="assets/images/Sade.png" />
+                        </div>
 
-                <p>
-                    Группа продемонстрировала необычайное долголетие и креативность своей творческой
-                    карьеры. Она лидировала музыкальных чартах с 1994 по 1995 год, став
-                    четырехкратно платиновой в США и продав более 2 миллионов копий в Европе.
-                </p>
+                        <div class="event__photo-right-block">
+                            <img class="event__photo-line" src="assets/images/right_line.png" />
+                            <p class="event__photo-text">
+                                <span class="event__photo-text--big">20:00</span> НАЧАЛО
+                                <br>ЛЕНИНА 10 | 2 ЭТАЖ
+                            </p>
+                            <img class="event__photo-line" src="assets/images/right_line.png" />
+                        </div>
+                    </div>
 
-                <ol>
-                    <li>Your Love Is King </li>
-                    <li>Hang On To Your Love </li>
-                    <li>Smooth Operator </li>
-                    <li>Jezebel </li>
-                    <li>The Sweetest Taboo </li>
-                    <li>Is It A Crime </li>
-                    <li>Never As Good As The First Time </li>
-                    <li>Love Is Stronger Than Pride </li>
-                    <li>Paradise </li>
-                </ol>
-            </div>
 
-            <form class="event event__reserve">
-
-                <div class=reserve__checks>
-                    Чекбоксы
                 </div>
 
-                <div class=reserve__scheme>
-                    Схема столов
+                <div class="event__content content">
+                    <h5>Программа мероприятия</h5>
+
+                    <ul>
+                        <li>20:15 — Приветствие гостей</li>
+                        <li>20:30 — Первая подача блюд | Салаты</li>
+                        <li>20:40 — Живой вокал | Композиции 1-3</li>
+                        <li>21:20 — Подача горячих блюд</li>
+                        <li>21:30 — Живой вокал | Композиции 4-7</li>
+                        <li>22:15 — Подача десерта</li>
+                        <li>22:30 — Живой вокал | Композиции 8-9 </li>
+                        <li>23:00 — Завершение вечера</li>
+                    </ul>
+
+                    <h5>Best of Sade</h5>
+
+                    <p>
+                        Первый альбом-компиляция Sade, выпущенный в 1994 году. Он содержит 9 треков,
+                        включая самые популярные хиты группы, раритеты и их любимые треки.
+                    </p>
+
+                    <p>
+                        Группа продемонстрировала необычайное долголетие и креативность своей творческой
+                        карьеры. Она лидировала музыкальных чартах с 1994 по 1995 год, став
+                        четырехкратно платиновой в США и продав более 2 миллионов копий в Европе.
+                    </p>
+
+                    <ol>
+                        <li>Your Love Is King </li>
+                        <li>Hang On To Your Love </li>
+                        <li>Smooth Operator </li>
+                        <li>Jezebel </li>
+                        <li>The Sweetest Taboo </li>
+                        <li>Is It A Crime </li>
+                        <li>Never As Good As The First Time </li>
+                        <li>Love Is Stronger Than Pride </li>
+                        <li>Paradise </li>
+                    </ol>
                 </div>
 
-                <div class=reserve__order>
-                    Оформление заказа
-                </div>
+                @@include('blocks/reserve.html', {"class": "event__reserve"})
 
-                <div class=reserve__legend>
-                    Легенда
-                </div>
+            </article>
 
-            </form>
+        </main>
 
-        </article>
+        @@include('blocks/divider.html', {"class": "home__divider-line"})
 
-    </main>
+        @@include('blocks/page-footer.html')
 
-    @@include('blocks/divider.html', {"class": "home__divider-line"})
-
-    @@include('blocks/page-footer.html')
-
-</body>
+    </body>
